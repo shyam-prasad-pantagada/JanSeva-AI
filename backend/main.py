@@ -5,7 +5,7 @@ Main application entry point.
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from backend.config import CORS_ORIGINS
+from config import CORS_ORIGINS
 from backend.routers import query, categories, health
 
 app = FastAPI(
